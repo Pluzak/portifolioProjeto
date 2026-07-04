@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Saiba mais sobre a trajetória de Jhemysom como desenvolvedor Front-End, suas competências técnicas, experiência profissional e formação.">
+    <meta name="author" content="Jhemysom">
+    <meta name="robots" content="index, follow">
+    <title>Sobre Mim | Jhemysom</title>
+    <!-- Estilos -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- CABEÇALHO & NAVEGAÇÃO -->
+    <header class="header" id="mainHeader">
+        <div class="container">
+            <a href="index.html" class="logo" id="logoLink">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+                Jhemysom.dev
+            </a>
+
+            <nav class="nav-menu" id="navigationMenu">
+                <a href="index.html" class="nav-link" id="navHome">Início</a>
+                <a href="sobre.html" class="nav-link active" id="navAbout">Sobre</a>
+                <a href="projetos.html" class="nav-link" id="navProjects">Projetos</a>
+                <a href="contato.html" class="nav-link" id="navContact">Contato</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggleButton" aria-label="Alternar tema escuro e claro">
+                    <svg class="sun-icon" viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="moon-icon" viewBox="0 0 24 24">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+
+                <button class="menu-toggle" id="mobileMenuButton" aria-label="Abrir menu de navegação">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL (SOBRE MIM) -->
+    <main class="container section" style="padding-top: calc(var(--header-height) + 3rem);">
+        <h1 class="section-title">Sobre Mim</h1>
+        <p class="section-subtitle">Conheça minha história, minha trajetória profissional e as tecnologias com as quais trabalho.</p>
+
+        <div class="about-grid" id="aboutDetails">
+            <div class="about-img-container">
+                <img src="img/profile_pic.jpeg" alt="Foto de Jhemysom" class="about-img" id="aboutProfileImage">
+            </div>
+            <div class="about-text" id="aboutBioText">
+                <h3>Um pouco sobre mim</h3>
+                <p>
+                    Olá! Sou o Jhemysom Lima, estudante de Engenharia de Software na Unicesumar. Meu foco atual é o desenvolvimento web, com conhecimentos sólidos em HTML, CSS e JavaScript, além de versionamento com Git e GitHub. Também trago na bagagem a vivência prática com eletrônica e programação de Arduino. Embora eu esteja no início da minha trajetória profissional na tecnologia, minha principal característica é a resiliência: sou um solucionador de problemas por natureza. Quando um desafio aparece, não importa o tempo que leve, eu 'quebro a cabeça' até encontrar a solução. Fora dos códigos, minha vida e meus valores são guiados pela minha fé como servo do único e verdadeiro Deus, Jesus Cristo.
+                </p>
+                <p>
+                    Minha jornada na programação começou com a curiosidade de entender como as coisas funcionam por trás das telas. Desde então, especializei-me no ecossistema JavaScript, aprimorando minhas habilidades em HTML5, CSS3, e bibliotecas modernas como o React, além de frameworks de estilo e ferramentas de automação.
+                </p>
+                
+            </div>
+        </div>
+
+        <!-- HABILIDADES (SKILLS) -->
+        <div class="skills-container" id="skillsSection">
+            <h2 class="section-title" style="font-size: 2rem; margin-bottom: 3rem;">Minhas Habilidades</h2>
+            
+            <div class="skills-grid">
+                <!-- Skill 1: HTML5 -->
+                <div class="skill-card" id="skillHTML">
+                    <div class="skill-card-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12 2L2 22l10-4 10 4L12 2z"/>
+                        </svg>
+                    </div>
+                    <div class="skill-name">HTML5</div>
+                    <div class="skill-level">Intermediário</div>
+                </div>
+
+                <!-- Skill 2: CSS3 -->
+                <div class="skill-card" id="skillCSS">
+                    <div class="skill-card-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12 2v20M2 12h20M2 2l20 20M2 22L22 2"/>
+                        </svg>
+                    </div>
+                    <div class="skill-name">CSS3</div>
+                    <div class="skill-level">Intermediário</div>
+                </div>
+
+                <!-- Skill 3: JavaScript -->
+                <div class="skill-card" id="skillJS">
+                    <div class="skill-card-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M3 3h18v18H3V3zm4.5 13.5h3V12h-3v4.5zm7.5 0h3V9h-3v7.5z"/>
+                        </svg>
+                    </div>
+                    <div class="skill-name">JavaScript</div>
+                    <div class="skill-level">Intermediário</div>
+                </div>
+    
+                <!-- Skill 5: Responsividade -->
+                <div class="skill-card" id="skillResponsive">
+                    <div class="skill-card-icon">
+                        <svg viewBox="0 0 24 24">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                            <line x1="8" y1="21" x2="16" y2="21"/>
+                            <line x1="12" y1="17" x2="12" y2="21"/>
+                        </svg>
+                    </div>
+                    <div class="skill-name">Layout Responsivo</div>
+                    <div class="skill-level">Avançado</div>
+                </div>
+
+                <!-- Skill 6: Git & GitHub -->
+                <div class="skill-card" id="skillGit">
+                    <div class="skill-card-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M12 2C6.477..."/>
+                        </svg>
+                    </div>
+                    <div class="skill-name">Git / GitHub / Versionamento</div>
+                    <div class="skill-level">Intermediário</div>
+                </div>
+            </div>
+        </div>
+    </main> 
+
+    <!-- FOOTER -->
+    <footer class="footer" id="mainFooter">
+        <div class="container footer-content">
+            <div class="social-links" id="footerSocials">
+                <a href="https://github.com/Pluzak" target="_blank" rel="noopener" class="social-link" aria-label="GitHub" id="githubLink">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
+                    </svg>
+                </a>
+                <a href="https://www.linkedin.com/in/jhemysom-%C3%A1lefe-b0a70b373/" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn" id="linkedinLink">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                    </svg>
+                </a>
+            </div>
+            
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
